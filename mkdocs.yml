@@ -1,5 +1,8 @@
 site_name: "Aplicaciones Web"
 site_description: "2º SMR - IES Tierrablanca"
+site_author: "Isidro Regañas"
+
+copyright: "© 2026 Isidro Regañas · Departamento de Informática · IES Tierrablanca"
 
 theme:
   name: material
