@@ -32,18 +32,18 @@ theme:
 nav:
   - Inicio: index.md
   - UT2. CSS3:
-    - Introducción: ut2-css/introduccion.md
-    - Contenidos: ut2-css/contenidos.md
-      - Introducción a CSS3: ut2-css/contenidos.md#introduccion-a-css3
-      - Selectores: ut2-css/contenidos.md#selectores
-      - Propiedades: ut2-css/contenidos.md#propiedades
-      - Unidades: ut2-css/contenidos.md#unidades
-      - Colores: ut2-css/contenidos.md#colores
-      - Posicionamiento: ut2-css/contenidos.md#posicionamiento
-      - Flexbox: ut2-css/contenidos.md#flexbox
-      - Grid: ut2-css/contenidos.md#grid
-    - Ejercicios: ut2-css/ejercicios.md
-    - Prácticas: ut2-css/practicas.md
+      - Introducción: ut2-css/introduccion.md
+      - Contenidos:
+          - Introducción a CSS3: "ut2-css/contenidos.md#introduccion-a-css3"
+          - Selectores: "ut2-css/contenidos.md#selectores"
+          - Propiedades: "ut2-css/contenidos.md#propiedades"
+          - Unidades: "ut2-css/contenidos.md#unidades"
+          - Colores: "ut2-css/contenidos.md#colores"
+          - Posicionamiento: "ut2-css/contenidos.md#posicionamiento"
+          - Flexbox: "ut2-css/contenidos.md#flexbox"
+          - Grid: "ut2-css/contenidos.md#grid"
+      - Ejercicios: ut2-css/ejercicios.md
+      - Prácticas: ut2-css/practicas.md    
 
 markdown_extensions:
   - admonition
