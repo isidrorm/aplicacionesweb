@@ -196,14 +196,7 @@ Modifica la actividad anterior para incorporar los estilos mediante la etiqueta 
 
 Modifica nuevamente la actividad utilizando únicamente el atributo `style` de las etiquetas HTML.
 
-## 6. Recursos adicionales
 
-Puedes utilizar CodePen para experimentar con HTML y CSS directamente desde el navegador.
-
-[Acceder a CodePen](https://codepen.io/pen/){ .md-button }
 
 ---
 
-**Fuente de consulta**
-
-Material didáctico elaborado tomando como referencia el artículo [¿Cómo usar CSS? de ManzDev](https://lenguajecss.com/css/introduccion/como-usar-css/).
